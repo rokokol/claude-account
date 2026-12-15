@@ -337,7 +337,7 @@ legacy_world init-parks-a-written-global-memory
 ca init laptop 2>/dev/null >/dev/null
 parked=("$CLAUDE_ACCOUNT_PROFILES_DIR"/laptop/CLAUDE.md.bak-init-*)
 if [[ -f "${parked[0]}" && "$(cat "${parked[0]}")" == "my rules" &&
-! -s "$CLAUDE_ACCOUNT_SHARED_DIR/CLAUDE.md" ]]; then
+  ! -s "$CLAUDE_ACCOUNT_SHARED_DIR/CLAUDE.md" ]]; then
   ok
 else
   fail "a hand-written CLAUDE.md was auto-promoted to shared instead of being parked"
